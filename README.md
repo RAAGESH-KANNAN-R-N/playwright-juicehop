@@ -28,5 +28,7 @@ cd playwright-juicehop
 
 **5. Run the tests**
 ```
+npm install
+npx playwright install
 npx playwright test
 ```
